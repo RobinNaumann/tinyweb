@@ -1,0 +1,15 @@
+{
+  "name": "tinyweb",
+  "module": "tinyweb.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "bun-plugin-dts": "^0.3.0",
+    "preact": "^10.27.0"
+  }
+}

@@ -1,0 +1,7 @@
+.hello {
+  text-align: center;
+  transition: scale 0.2s;
+  &:hover {
+    scale: 1.1;
+  }
+}
